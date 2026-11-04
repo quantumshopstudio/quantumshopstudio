@@ -605,6 +605,9 @@ section {
   height: 100%;
   border: 0;
   border-radius: var(--radius-lg);
+  /* self-hosted 4:3 webcam video cropped into the 16:9 frame */
+  object-fit: cover;
+  background: #000;
 }
 
 /* ============================================================================
