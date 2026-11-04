@@ -189,12 +189,22 @@
           <div style="display: flex; flex-direction: column; gap: 2rem;">
             <!-- Loom Video -->
             <div>
-              <p style="color: var(--color-cyan); font-size: var(--text-sm); font-weight: 600; margin: 0 0 0.75rem 0; text-transform: uppercase; letter-spacing: 0.05em;">Watch my 20-second intro</p>
+              <p style="color: var(--color-cyan); font-size: var(--text-sm); font-weight: 600; margin: 0 0 0.75rem 0; text-transform: uppercase; letter-spacing: 0.05em;">Watch my 30-second intro</p>
               <div style="position: relative; aspect-ratio: 16/9; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card);">
-                <button type="button" class="video-facade" data-embed="https://www.loom.com/embed/9394ae93bcd243b1865da10b4047e81a" data-title="Justin Scaman - Quantum Shop Studio intro - Shopify development specialist explaining how we partner for scalable, accessible storefronts" aria-label="Play video: Justin Scaman's 20-second intro">
-                  <img src="img/loom-poster-intro.jpg" alt="" width="640" height="480" loading="lazy" />
-                  <span class="video-facade__play" aria-hidden="true">&#9654;</span>
-                </button>
+                <video
+                  class="hero__video"
+                  controls
+                  preload="none"
+                  playsinline
+                  poster="img/video-poster-about.jpg"
+                  width="1280"
+                  height="720"
+                  aria-label="Justin Scaman's 30-second intro: federal contractor by day running SharePoint and Power Platform systems for 150-plus people, bringing that reliability to Shopify one client at a time"
+                >
+                  <source src="media/about-intro.mp4" type="video/mp4" />
+                  <track kind="captions" src="media/about-captions.vtt" srclang="en" label="English" />
+                  Your browser doesn't support embedded video.
+                </video>
               </div>
               <p style="color: var(--color-text-muted); font-size: var(--text-sm); margin: 0.75rem 0 0 0; text-align: center; font-weight: var(--weight-semibold);">Justin Scaman</p>
             </div>
@@ -554,6 +564,5 @@
   </footer>
 
   <script src="js/nav.js" defer></script>
-  <script src="js/video-facade.js" defer></script>
 </body>
 </html>
