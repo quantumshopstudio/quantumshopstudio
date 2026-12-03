@@ -453,10 +453,6 @@ section {
     grid-template-columns: 1fr !important;
   }
 
-  .hero__highlights {
-    grid-template-columns: 1fr !important;
-  }
-
   .about__pillars {
     grid-template-columns: 1fr !important;
   }
@@ -484,15 +480,6 @@ section {
 
 @media (max-width: 1024px) {
   .hero__wrapper {
-    grid-template-columns: 1fr;
-  }
-  .hero__highlights {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 768px) {
-  .hero__highlights {
     grid-template-columns: 1fr;
   }
 }
@@ -573,12 +560,10 @@ section {
   margin-bottom: 2rem;
 }
 
-.hero__highlights {
-  display: grid;
-  gap: 1rem;
-  grid-template-columns: repeat(3, 1fr);
-  grid-column: 1 / -1;
-  margin-top: 3rem;
+/* Proof chips sit under the copy column on desktop and after the video on phones */
+.hero__proof {
+  grid-column: 1;
+  margin: -1rem 0 0;
 }
 
 /* Hero Video */
@@ -754,11 +739,6 @@ main {
 .card:hover {
   border-color: var(--color-cyan);
   box-shadow: var(--shadow-glow-cyan);
-}
-
-.card--highlight {
-  padding: 1.5rem;
-  list-style: none;
 }
 
 .card--service {
